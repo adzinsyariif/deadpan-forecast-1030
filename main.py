@@ -42,14 +42,20 @@ Draft candidates (each scored 1-5 per criterion, total /25):
 Winner: B (23/25). It is the only candidate that is simultaneously a
 clean broadcast line, a concrete invented place, and a deadpan joke that
 lands in one word. Draft below ships B as written; revisions follow.
+
+Revision 1: tighten the broadcast opening. Cut the filler "will see ...
+today, with ... through" and lead with the city-colon format a forecaster
+actually reads ("Port Vane: high of 61, light rain until noon, then ...").
+Same joke, same numbers, better pacing (C5) and a plainer, more confident
+tone (C4); the ferry beat now arrives sooner and lands harder.
 """
 
 import os
 
-# Draft winner (candidate B, verbatim).
+# Revision 1: city-colon broadcast opening, filler cut (see docstring).
 ENTRY = (
-    "Port Vane will see a high of 61 today, with light rain through noon "
-    "and the harbor fog lifting just in time to hide the 3 p.m. ferry again."
+    "Port Vane: high of 61, light rain until noon, then harbor fog "
+    "lifting just in time to hide the 3 p.m. ferry again."
 )
 
 
