@@ -48,14 +48,20 @@ today, with ... through" and lead with the city-colon format a forecaster
 actually reads ("Port Vane: high of 61, light rain until noon, then ...").
 Same joke, same numbers, better pacing (C5) and a plainer, more confident
 tone (C4); the ferry beat now arrives sooner and lands harder.
+
+Revision 2: sharpen the deadpan beat. "harbor fog lifting" becomes "the
+harbor fog lifts" -- present-tense forecaster voice, the way a straight-
+faced meteorologist states a routine fact, and the added "the" gives the
+clause the natural cadence of a spoken line. No new absurdity, no padding:
+the joke stays the single flat word "again" at the end. Final line below.
 """
 
 import os
 
-# Revision 1: city-colon broadcast opening, filler cut (see docstring).
+# Revision 2 (final): present-tense "lifts", natural spoken cadence.
 ENTRY = (
-    "Port Vane: high of 61, light rain until noon, then harbor fog "
-    "lifting just in time to hide the 3 p.m. ferry again."
+    "Port Vane: high of 61, light rain until noon, then the harbor fog "
+    "lifts just in time to hide the 3 p.m. ferry again."
 )
 
 
